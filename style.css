@@ -1,0 +1,15 @@
+#main-title{
+    background-color: rgb(70, 153, 230);
+    color: blue;
+}
+.intro-paragraph
+{
+    color: #8a2be2
+}
+#color-box{
+    color: coral;
+    background-color: yellow;
+}
+.para{
+    background-color: rgba(0, 128, 0 ,0.3);
+}
